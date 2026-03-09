@@ -1,4 +1,4 @@
-package com.orders.state;
+package com.notifications.state;
 
 import java.util.concurrent.ConcurrentHashMap;
 

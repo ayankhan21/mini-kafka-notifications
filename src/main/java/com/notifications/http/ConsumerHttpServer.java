@@ -1,6 +1,6 @@
-package com.orders.http;
+package com.notifications.http;
 
-import com.orders.state.ConsumerState;
+import com.notifications.state.ConsumerState;
 import com.sun.net.httpserver.HttpServer;
 
 import java.io.InputStream;
@@ -23,8 +23,8 @@ public class ConsumerHttpServer {
     public void start() throws Exception {
         HttpServer server = HttpServer.create(new InetSocketAddress(8082), 0);
 
-        // GET /metrics/orders-service — called by node aggregator every 1-3s
-        server.createContext("/metrics/orders-service", exchange -> {
+        // GET /metrics/notifications-service — called by node aggregator every 1-3s
+        server.createContext("/metrics/notifications-service", exchange -> {
             if (exchange.getRequestMethod().equalsIgnoreCase("GET")) {
                 String response = buildMetricsJson();
                 exchange.getResponseHeaders().set("Content-Type", "application/json");
@@ -71,7 +71,7 @@ public class ConsumerHttpServer {
 
     private String buildMetricsJson() {
         StringBuilder sb = new StringBuilder();
-        sb.append("{ \"consumerName\": \"orders-service\",");
+        sb.append("{ \"consumerName\": \"notifications-service\",");
         sb.append("\"totalEventsConsumed\": ").append(consumerState.getTotalEventsConsumed()).append(",");
         sb.append("\"partitions\": [");
 

@@ -1,8 +1,8 @@
 package com.notifications;
 
-import com.orders.http.ConsumerHttpServer;
+import com.notifications.http.ConsumerHttpServer;
+import com.notifications.state.ConsumerState;
 import com.orders.partition.PartitionAssigner;
-import com.orders.state.ConsumerState;
 import com.proto.ConsumerProto;
 import com.proto.ConsumerServiceGrpc;
 import io.grpc.ManagedChannel;
