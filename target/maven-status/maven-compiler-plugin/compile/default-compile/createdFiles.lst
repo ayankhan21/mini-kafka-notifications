@@ -14,6 +14,7 @@ com\proto\ConsumerProto$SubscribeRequest$1.class
 com\proto\ConsumerServiceGrpc$ConsumerServiceBaseDescriptorSupplier.class
 com\proto\ConsumerServiceGrpc$ConsumerServiceImplBase.class
 com\proto\ConsumerServiceGrpc.class
+com\notifications\NotificationsConsumer.class
 com\proto\ConsumerServiceGrpc$ConsumerServiceFutureStub.class
 com\proto\ConsumerServiceGrpc$MethodHandlers.class
 com\proto\ConsumerProto$SubscribeRequest$Builder.class
@@ -21,7 +22,6 @@ com\proto\ConsumerProto$EventOrBuilder.class
 com\proto\ConsumerProto.class
 com\orders\state\ConsumerState.class
 com\proto\ConsumerServiceGrpc$1.class
-com\orders\NotificationsConsumer$1.class
 com\proto\ConsumerProto$Event$1.class
 com\proto\ConsumerServiceGrpc$ConsumerServiceMethodDescriptorSupplier.class
-com\orders\NotificationsConsumer.class
+com\notifications\NotificationsConsumer$1.class

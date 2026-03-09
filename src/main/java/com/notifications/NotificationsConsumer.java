@@ -1,4 +1,4 @@
-package com.orders;
+package com.notifications;
 
 import com.orders.http.ConsumerHttpServer;
 import com.orders.partition.PartitionAssigner;
@@ -19,8 +19,8 @@ import java.util.Map;
 
 public class NotificationsConsumer {
 
-    private static final String CONSUMER_GROUP = "orders-group";
-    private static final String CONSUMER_NAME = "orders-service";
+    private static final String CONSUMER_GROUP = "notifications-group";
+    private static final String CONSUMER_NAME = "notifications-service";
 
     private static ConsumerState consumerState = new ConsumerState();
     private static ManagedChannel channel;
